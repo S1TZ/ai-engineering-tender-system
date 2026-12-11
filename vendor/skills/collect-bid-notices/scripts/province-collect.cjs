@@ -8754,7 +8754,9 @@ function buildMarkdown(prov, ad, result, args) {
 const XLSX_HEADER = ["序号", "项目地点", "开标时间", "项目名称", "资金来源", "工期", "资质要求", "业绩要求", "控制价万元", "保证金万元", "评标办法", "联合体", "满分标准", "招标方式", "建设规模", "招标范围", "项目编号", "项目经理", "链接", "招标文件", "附件说明", "中标人", "中标价万元", "项目负责人", "中标得分", "排名", "合同金额万元", "招标人", "承包人"];
 const BIAOBIAOTONG_HEADER = ["序号", "项目地点", "开标时间", "项目名称", "资金来源", "工期", "资质要求", "业绩要求", "控制价万元", "保证金万元", "评标办法", "联合体", "满分标准", "链接", "招标文件", "备注"];
 const PROJECT18_HEADER = ["序号", "项目地点", "开标时间", "项目名称", "建设规模", "招标范围", "资金来源", "工期", "资质要求", "业绩要求", "控制价万元", "保证金万元", "评标办法", "联合体", "满分标准", "链接", "招标文件", "备注"];
+// CSV_HEADER 是内部取值 key（37 列，导出兼容既有自检）；交付表格用中文表头 CSV_HEADER_CN（含来源列）。
 const CSV_HEADER = ["date", "city", "type", "tenderType", "title", "url", "projectCode", "method", "scale", "scope", "approval", "manager", "owner", "agency", "bidOpen", "duration", "controlPrice", "budget", "bond", "funding", "qualification", "performance", "evaluation", "consortium", "fullScore", "contact", "phone", "docLink", "_attachNote", "winner", "winPrice", "winManager", "winScore", "rank", "contractAmount", "partyA", "partyB"];
+const CSV_HEADER_CN = ["日期", "地区", "公告类型", "项目类型", "项目名称", "公告链接", "项目编号", "招标方式", "建设规模", "招标范围", "审批文号", "项目经理", "招标人", "代理机构", "开标时间", "工期", "控制价(万元)", "预算/概算(万元)", "保证金(万元)", "资金来源", "资质要求", "业绩要求", "评标办法", "联合体", "满分标准", "联系人", "联系电话", "招标文件链接", "附件说明", "中标人", "中标价(万元)", "项目负责人", "中标得分", "排名", "合同金额(万元)", "甲方", "乙方", "来源"];
 
 function cleanOutputCell(value) {
   if (value == null) return "";
@@ -8996,8 +8998,10 @@ function resolveOutputPaths(args) {
       // CSV 是本工具自有格式，比标标通 16 列兼容版更全：额外带招标人/代理机构/联系人/电话/项目编号等
       // budget（工程概算/投资估算）独立成列：它与 controlPrice 是两个不同事实，
       // 合并即造假。标标通 16 列无此项，故只落在 CSV，不进兼容版 XLSX。
-      const rows = result.map(r => CSV_HEADER.map(h => csvCell(r[h])).join(","));
-      fs.writeFileSync(csvPath, "﻿" + [CSV_HEADER.join(","), ...rows].join("\n"));
+      // 来源必标：按实际取数来源标注 ztb / ggzy，不因优先级冒充。
+      const sourceTag = /ztb/i.test(String((ad && ad.base) || "")) ? "ztb" : "ggzy";
+      const rows = result.map(r => [...CSV_HEADER.map(f => csvCell(r[f])), csvCell(sourceTag)].join(","));
+      fs.writeFileSync(csvPath, "﻿" + [CSV_HEADER_CN.join(","), ...rows].join("\n"));
       console.error("CSV:", csvPath);
     }
     const reportPath = writeRunReport(xlsxPath || mdPath, buildRunReport(args.province, ad, result, args, {

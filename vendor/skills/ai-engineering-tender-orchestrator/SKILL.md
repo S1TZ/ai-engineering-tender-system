@@ -30,7 +30,7 @@ DISCOVERED
 
 | 用户意图 | 调用 Skill / 能力 | 产出 |
 |---|---|---|
-| 帮我找项目 | `collect-bid-notices`；公开站可用 Python/API 直采 | 候选项目清单 |
+| 帮我找项目 | 按 `references/data-sources.md`：**ztb 优先**（browser-skill 本人登录态），失败则 **ggzy 静默兜底**（collect-bid-notices 直采）；每条结果标注来源 `ztb`/`ggzy` | 带来源标注的候选项目清单 |
 | 下载这个项目的招标文件 | `browser-skill`；用户本人登录后按项目下载 | 本地附件文件 |
 | 分析招标文件 | `engineering-bid-assistant` | 拆标报告、资格条件、评分标准、废标条款 |
 | 制作施工组织设计 | `engineering-bid-assistant` 出专业内容，`tender-writing-suite` 组织章节 | 技术标章节 |
@@ -63,6 +63,7 @@ DISCOVERED
 
 - 先读 `references/workflow.md` 判断当前阶段。
 - 按 `references/skill-routing.md` 选择专业 Skill，不重复处理同一任务。
+- 找项目时按 `references/data-sources.md` 执行双源策略：ztb 优先、ggzy 静默兜底，**每条结果必须标注来源 `ztb`/`ggzy`**。
 - 到达人工节点时按 `references/human-approval.md` 暂停。
 - 每个项目建立独立文件夹，所有输入输出写 `logs/state.jsonl`。
 - 出错时按 `references/error-handling.md` 记录、恢复或暂停。

@@ -2,7 +2,7 @@
 
 ## 根目录
 
-`C:\Users\nero8\Documents\AI工程招投标工作区`
+默认 `%USERPROFILE%\Documents\AI工程招投标工作区`；若设置环境变量 `TENDER_WORKSPACE`，以该变量为准。一键安装脚本会自动创建该目录并按阶段建好子目录。
 
 ## 单项目目录命名
 
@@ -28,12 +28,15 @@
   "input_files": [],
   "output_files": [],
   "skill": "collect-bid-notices",
+  "source": "ggzy",
   "status": "success",
   "time": "2026-12-11T14:00:00+08:00",
   "error": null,
   "human_approval": null
 }
 ```
+
+`source` 取值 `ztb` 或 `ggzy`，标识该记录的**实际取数来源**（见 `data-sources.md`），必填、不得留空、不得按优先源回填。
 
 ## 禁止事项
 

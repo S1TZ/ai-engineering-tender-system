@@ -28,12 +28,15 @@
   "input_files": [],
   "output_files": [],
   "skill": "collect-bid-notices",
+  "source": "ggzy",
   "status": "success",
   "time": "2026-12-11T14:00:00+08:00",
   "error": null,
   "human_approval": null
 }
 ```
+
+`source` 取值 `ztb` 或 `ggzy`，标识该记录的**实际取数来源**（见 `data-sources.md`），必填、不得留空、不得按优先源回填。
 
 ## 禁止事项
 

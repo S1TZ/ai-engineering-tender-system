@@ -40,23 +40,28 @@ reports\              ← 审计报告
 
 看到绿色的 **「安装完成！」** 就成了。窗口里如果出现黄色的 `[注意]`，只是告诉你某个可选项没装，不影响主体功能。
 
-### 采集是怎么工作的（脚本直采 + Skill 配合）
+### 采集是怎么工作的（双源 + 来源必标）
+
+数据源优先级：**ztb 优先，ggzy 静默兜底**，每条结果都标注来源。
 
 ```
 你说"帮我找项目"
    ↓
-collect-bid-notices Skill   ← 负责筛选规则、字段口径、结果解读
-   ↓ 调用 Node 脚本（零依赖，用 node fetch 直连官方站）
-province-collect.cjs        ← 真正去网站抓数据的爬虫
+① 先试 ztb（ztb.zj.gov.cn）        ← 优先源，需你本人登录 browser-skill 浏览器
+   ↓ 不可用 / 无结果 / 未登录
+② 静默切 ggzy（ggzy.zj.gov.cn）    ← 兜底源，公开免登录，脚本直采
    ↓
-XLSX / CSV / Markdown + 官方详情链接 + 运行报告 sidecar
+collect-bid-notices 的 Node 脚本 province-collect.cjs 负责直采、筛选、解读
+   ↓
+XLSX / CSV / Markdown + 官方链接 + 【每条标注 source: ztb 或 ggzy】+ 运行报告
    ↓
 总控 Skill 接手 → 你确认是否投标
 ```
 
-- **公开公告**（31 省 + 兵团）：Node 脚本 HTTP 直采官方公共资源交易平台，不绕过登录/验证码/CA。
-- **登录后才能看的招标文件附件**：走 `browser-skill`，需要你本人登录平台后下载。
-- 脚本已随 `collect-bid-notices` 一起打包，装好 Node.js 就能用，不用单独下载爬虫。
+- **ztb**：统一招投标交易平台，登录后数据更全，是优先源；需要你本人登录，不绕过验证码/CA。
+- **ggzy**：公共资源交易服务平台，公开接口免登录；ztb 不可用时**静默**切换，不打断你、不提示登录。
+- **来源必标**：每条公告、候选清单、状态记录都要写 `source: ztb` 或 `source: ggzy`，标的是**实际取数来源**——从 ggzy 抓到的就写 ggzy，绝不会因为 ztb 优先就冒充 ztb。
+- 脚本已随 `collect-bid-notices` 一起打包，装好 Node.js 就能用。
 
 > 采集脚本是 `.cjs` 文件，**必须先装 Node.js**；只装 Python 是不够的。
 
@@ -79,7 +84,7 @@ XLSX / CSV / Markdown + 官方详情链接 + 运行报告 sidecar
 | Skill | 作用 |
 |---|---|
 | `ai-engineering-tender-orchestrator` | **总控**：路由 + 状态机 + 人工确认卡点 |
-| `collect-bid-notices` | 公开招标公告采集与筛选 |
+| `collect-bid-notices` | 公告采集与筛选（ggzy 公开直采，ztb 经浏览器登录态） |
 | `browser-skill` | 需要登录平台时，用浏览器下载招标文件附件 |
 | `engineering-bid-assistant` | 拆标：资格条件、评分标准、废标条款 |
 | `tender-writing-suite` | 施工组织设计、标书章节写作与 DOCX 合册 |
@@ -88,7 +93,7 @@ XLSX / CSV / Markdown + 官方详情链接 + 运行报告 sidecar
 
 ## 你会用到的指令
 
-- `帮我找项目` — 采集候选公告
+- `帮我找项目` — 采集候选公告（ztb 优先、ggzy 兜底，每条标来源）
 - `下载这个项目的招标文件` — 需你本人登录平台
 - `分析招标文件` — 出拆标报告
 - `制作施工组织设计` — 技术标专业内容

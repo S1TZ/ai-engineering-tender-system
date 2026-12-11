@@ -1,0 +1,1764 @@
+{
+  "schema_version": "project18-capabilities.v1",
+  "stage": "zb",
+  "snapshot_at": "2026-08-20T00:00:00+08:00",
+  "audited_fields": [
+    "publishDate",
+    "region",
+    "bidOpen",
+    "title",
+    "scale",
+    "scope",
+    "funding",
+    "duration",
+    "qualification",
+    "performance",
+    "controlPrice",
+    "bond",
+    "evaluation",
+    "consortium",
+    "fullScore",
+    "url",
+    "docLink"
+  ],
+  "field_statuses": [
+    "FIELD_VERIFIED_LIST",
+    "FIELD_VERIFIED_DETAIL",
+    "FIELD_VERIFIED_ATTACHMENT",
+    "FIELD_PRESENT_UNPARSED",
+    "FIELD_NOT_DISCLOSED",
+    "FIELD_NO_SAMPLE",
+    "FIELD_RESTRICTED",
+    "FIELD_OCR_REQUIRED",
+    "FIELD_BROWSER_REQUIRED",
+    "FIELD_FAILED",
+    "FIELD_UNVERIFIED"
+  ],
+  "evidence": {
+    "bootstrap:inventory-20260820": {
+      "kind": "inventory",
+      "path": "scripts/province-collect.cjs",
+      "code_commit": "91877ccf73f0d5b1f10f200c9ee0c216c5ae77d2",
+      "code_dirty": false,
+      "note": "62 adapter bootstrap inventory; FIELD_UNVERIFIED is not a verified capability claim"
+    },
+    "fixture:guangdong-project18-gold": {
+      "kind": "fixture",
+      "path": "reference/evidence/guangdong-project18-gold.json",
+      "code_commit": "91877ccf73f0d5b1f10f200c9ee0c216c5ae77d2",
+      "code_dirty": false,
+      "note": "Clean-main live verification for Longcheng, Tancun and Kemu official YGP notices"
+    },
+    "fixture:a1-hunan-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a1-structured-project18-20260821.json",
+      "code_commit": "130dcc3b1881d99211e21a146b351c922f498267",
+      "code_dirty": false
+    },
+    "fixture:a1-hubei-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a1-structured-project18-20260821.json",
+      "code_commit": "c312f8b0839dd53d0e9b3544c5b35f2a17620d96",
+      "code_dirty": false
+    },
+    "fixture:a1-guizhou-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a1-structured-project18-20260821.json",
+      "code_commit": "130dcc3b1881d99211e21a146b351c922f498267",
+      "code_dirty": false
+    },
+    "fixture:a1-yunnan-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a1-structured-project18-20260821.json",
+      "code_commit": "130dcc3b1881d99211e21a146b351c922f498267",
+      "code_dirty": false
+    },
+    "fixture:a1-neimenggu-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a1-structured-project18-20260821.json",
+      "code_commit": "130dcc3b1881d99211e21a146b351c922f498267",
+      "code_dirty": false
+    },
+    "fixture:a1-tianjin-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a1-structured-project18-20260821.json",
+      "code_commit": "dead8ba05b2cea7fd0dea82934ed2db29c468834",
+      "code_dirty": false
+    },
+    "fixture:a1-jilin-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a1-structured-project18-20260821.json",
+      "code_commit": "130dcc3b1881d99211e21a146b351c922f498267",
+      "code_dirty": false
+    },
+    "fixture:a2-anhui-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a2-structured-project18-20260821.json",
+      "code_commit": "ad1f2ca845d360987c49d8d880880b6fea65c6ee",
+      "code_dirty": false
+    },
+    "fixture:a2-xizang-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a2-structured-project18-20260821.json",
+      "code_commit": "ad1f2ca845d360987c49d8d880880b6fea65c6ee",
+      "code_dirty": false
+    },
+    "fixture:a2-gansu-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a2-structured-project18-20260821.json",
+      "code_commit": "ad1f2ca845d360987c49d8d880880b6fea65c6ee",
+      "code_dirty": false
+    },
+    "fixture:a2-liaoning-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a2-structured-project18-20260821.json",
+      "code_commit": "ad1f2ca845d360987c49d8d880880b6fea65c6ee",
+      "code_dirty": false
+    },
+    "fixture:a2-fujian-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a2-structured-project18-20260821.json",
+      "code_commit": "51a994d0de8ef6b13facea76146537c7ed577377",
+      "code_dirty": false
+    },
+    "fixture:a2-chongqing-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a2-structured-project18-20260821.json",
+      "code_commit": "ad1f2ca845d360987c49d8d880880b6fea65c6ee",
+      "code_dirty": false
+    },
+    "fixture:a2-henan-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a2-structured-project18-20260821.json",
+      "code_commit": "51a994d0de8ef6b13facea76146537c7ed577377",
+      "code_dirty": false
+    },
+    "fixture:a3-qingdao-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a3-city-structured-project18-20260821.json",
+      "code_commit": "dc12d1ed57ddcdea54369c7a7a2a423ef5100532",
+      "code_dirty": false
+    },
+    "fixture:a3-wuhan-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a3-city-structured-project18-20260821.json",
+      "code_commit": "dc12d1ed57ddcdea54369c7a7a2a423ef5100532",
+      "code_dirty": false
+    },
+    "fixture:a3-jinan-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a3-city-structured-project18-20260821.json",
+      "code_commit": "f2a482c4bf96befa9c3790e9e60923bb63cf7a6e",
+      "code_dirty": false
+    },
+    "fixture:a3-ningbo-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a3-city-structured-project18-20260821.json",
+      "code_commit": "dc12d1ed57ddcdea54369c7a7a2a423ef5100532",
+      "code_dirty": false
+    },
+    "fixture:a3-zhongshan-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a3-city-structured-project18-20260821.json",
+      "code_commit": "dc12d1ed57ddcdea54369c7a7a2a423ef5100532",
+      "code_dirty": false
+    },
+    "fixture:a3-nanjing-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a3-city-structured-project18-20260821.json",
+      "code_commit": "dc12d1ed57ddcdea54369c7a7a2a423ef5100532",
+      "code_dirty": false
+    },
+    "fixture:a3-shenzhen-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/a3-city-structured-project18-20260821.json",
+      "code_commit": "a71ebf0c5ea61729c24b7c18de933c47dfab1a4c",
+      "code_dirty": false
+    },
+    "fixture:b1-jiangsu-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b1-epoint-project18-20260822.json",
+      "code_commit": "0f71b750eaca71a7560886014ca5b163619e3397",
+      "code_dirty": false
+    },
+    "fixture:b1-zhejiang-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b1-epoint-project18-20260822.json",
+      "code_commit": "665107518d87b1de74d08a6ea6e4ec3f3dad849a",
+      "code_dirty": false
+    },
+    "fixture:b1-hainan-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b1-epoint-project18-20260822.json",
+      "code_commit": "0f71b750eaca71a7560886014ca5b163619e3397",
+      "code_dirty": false
+    },
+    "fixture:b1-heilongjiang-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b1-epoint-project18-20260822.json",
+      "code_commit": "0f71b750eaca71a7560886014ca5b163619e3397",
+      "code_dirty": false
+    },
+    "fixture:production02-gap32-b": {
+      "kind": "fixture",
+      "path": "reference/evidence/production02-gap32-b-v1.json",
+      "code_commit": "56b48366183e3e224b24349aa6851f3631214c0e",
+      "code_dirty": false
+    },
+    "fixture:b1-anyang-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b1-epoint-project18-20260822.json",
+      "code_commit": "665107518d87b1de74d08a6ea6e4ec3f3dad849a",
+      "code_dirty": false
+    },
+    "fixture:b1-changzhou-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b1-epoint-project18-20260822.json",
+      "code_commit": "665107518d87b1de74d08a6ea6e4ec3f3dad849a",
+      "code_dirty": false
+    },
+    "fixture:b2-luoyang-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b2-epoint-project18-20260822.json",
+      "code_commit": "a0aeb5c61aa0abf40cbf04ee02200648a17302d4",
+      "code_dirty": false
+    },
+    "fixture:b2-zhengzhou-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b2-epoint-project18-20260822.json",
+      "code_commit": "05475a98e34c058caf563875d03813bcc0cdcffd",
+      "code_dirty": false
+    },
+    "fixture:b2-sichuan-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b2-epoint-project18-20260822.json",
+      "code_commit": "05475a98e34c058caf563875d03813bcc0cdcffd",
+      "code_dirty": false
+    },
+    "fixture:b2-xinjiangbt-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b2-epoint-project18-20260822.json",
+      "code_commit": "a0aeb5c61aa0abf40cbf04ee02200648a17302d4",
+      "code_dirty": false
+    },
+    "fixture:b2-xuzhou-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b2-epoint-project18-20260822.json",
+      "code_commit": "05475a98e34c058caf563875d03813bcc0cdcffd",
+      "code_dirty": false
+    },
+    "fixture:b2-ningxia-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b2-epoint-project18-20260822.json",
+      "code_commit": "a0aeb5c61aa0abf40cbf04ee02200648a17302d4",
+      "code_dirty": false
+    },
+    "fixture:b3-xinjiang-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b3-epointx-project18-20260822.json",
+      "code_commit": "28d1994d62768a5df9c823fe5633b3a69a0e99aa",
+      "code_dirty": false
+    },
+    "fixture:b3-jiangxi-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b3-epointx-project18-20260822.json",
+      "code_commit": "d7962bb6856ddd23b782209b99321933d92aee73",
+      "code_dirty": false
+    },
+    "fixture:b3-qinghai-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b3-epointx-project18-20260822.json",
+      "code_commit": "356e541fbfdefafd817c01a81c084c61ae946265",
+      "code_dirty": false
+    },
+    "fixture:b3-yichang-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b3-epointx-project18-20260822.json",
+      "code_commit": "356e541fbfdefafd817c01a81c084c61ae946265",
+      "code_dirty": false
+    },
+    "fixture:b3-weifang-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b3-epointx-project18-20260822.json",
+      "code_commit": "d7962bb6856ddd23b782209b99321933d92aee73",
+      "code_dirty": false
+    },
+    "fixture:b3-wuxi-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b3-epointx-project18-20260822.json",
+      "code_commit": "d7962bb6856ddd23b782209b99321933d92aee73",
+      "code_dirty": false
+    },
+    "fixture:b4-hefei-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b4-epoint-project18-20260822.json",
+      "code_commit": "b3fa3f5127e2503f23f21ab3066fc681d6522b92",
+      "code_dirty": false
+    },
+    "fixture:b4-linyi-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b4-epoint-project18-20260822.json",
+      "code_commit": "6b9561cb31ecfc193cc83bf22f9a9ff6236f3cdb",
+      "code_dirty": false
+    },
+    "fixture:b4-yantai-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/b4-epoint-project18-20260822.json",
+      "code_commit": "b3fa3f5127e2503f23f21ab3066fc681d6522b92",
+      "code_dirty": false
+    },
+    "fixture:c1-beijing-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c1-htmlpdf-project18-20260822.json",
+      "code_commit": "eb0dd4e0c08df23b37ed777f552ec5312871bd63",
+      "code_dirty": false
+    },
+    "fixture:c1-shanxi-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c1-htmlpdf-project18-20260822.json",
+      "code_commit": "d0e0331c8e4e5abe739b1edabc975acbf3a12cec",
+      "code_dirty": false
+    },
+    "fixture:c1-hebei-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c1-htmlpdf-project18-20260822.json",
+      "code_commit": "41ed0ebaa64397ea13477daa7e5d346da019fce2",
+      "code_dirty": false
+    },
+    "fixture:c1-shanghai-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c1-htmlpdf-project18-20260822.json",
+      "code_commit": "642661c5017a79266d34e8fb55ac3d207c119c6b",
+      "code_dirty": false
+    },
+    "fixture:c1-shandong-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c1-htmlpdf-project18-20260822.json",
+      "code_commit": "a7e4ec60111d1085c507b033a3f810e0322306b6",
+      "code_dirty": false
+    },
+    "fixture:c1-guangxi-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c1-htmlpdf-project18-20260822.json",
+      "code_commit": "eb0dd4e0c08df23b37ed777f552ec5312871bd63",
+      "code_dirty": false
+    },
+    "fixture:c2-mianyang-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c2-cityhtml-project18-20260822.json",
+      "code_commit": "e092b6c75f69470f5d4fef447d3a950c201084e1",
+      "code_dirty": false
+    },
+    "fixture:c2-qinhuangdao-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c2-cityhtml-project18-20260822.json",
+      "code_commit": "9b824eb5d461816634d53067c2b02e46aec58643",
+      "code_dirty": false
+    },
+    "fixture:c2-nantong-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c2-cityhtml-project18-20260822.json",
+      "code_commit": "9b824eb5d461816634d53067c2b02e46aec58643",
+      "code_dirty": false
+    },
+    "fixture:c2-huizhou-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c2-cityhtml-project18-20260822.json",
+      "code_commit": "9b824eb5d461816634d53067c2b02e46aec58643",
+      "code_dirty": false
+    },
+    "fixture:c2-jiaxing-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c2-cityhtml-project18-20260822.json",
+      "code_commit": "e092b6c75f69470f5d4fef447d3a950c201084e1",
+      "code_dirty": false
+    },
+    "fixture:c2-wenzhou-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c2-cityhtml-project18-20260822.json",
+      "code_commit": "e092b6c75f69470f5d4fef447d3a950c201084e1",
+      "code_dirty": false
+    },
+    "fixture:c3-quanzhou-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c3-specialhtml-project18-20260822.json",
+      "code_commit": "e3bae3c7ba5d9dc49bbc256a3b869b831d06d166",
+      "code_dirty": false
+    },
+    "fixture:c3-yueyang-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c3-specialhtml-project18-20260822.json",
+      "code_commit": "e3bae3c7ba5d9dc49bbc256a3b869b831d06d166",
+      "code_dirty": false
+    },
+    "fixture:c3-zunyi-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/c3-specialhtml-project18-20260822.json",
+      "code_commit": "e3bae3c7ba5d9dc49bbc256a3b869b831d06d166",
+      "code_dirty": false
+    },
+    "fixture:d-shaanxi-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/d-restricted-project18-20260822.json",
+      "code_commit": "5c3d8291acf963d04a6bf3bd4c0eb940d433927f",
+      "code_dirty": false
+    },
+    "fixture:d-yibin-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/d-restricted-project18-20260822.json",
+      "code_commit": "2bd0f0a8e4a30ea0e882bbf2e1bddc426b5583ee",
+      "code_dirty": false
+    },
+    "fixture:d-dingxi-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/d-restricted-project18-20260822.json",
+      "code_commit": "5c3d8291acf963d04a6bf3bd4c0eb940d433927f",
+      "code_dirty": false
+    },
+    "fixture:d-suzhou-project18": {
+      "kind": "fixture",
+      "path": "reference/evidence/d-restricted-project18-20260822.json",
+      "code_commit": "b104b177e40fb3b4b7b052bfe01c958649a10e01",
+      "code_dirty": false
+    },
+    "fixture:nationwide-100-baseline-v2": {
+      "kind": "accuracy_audit",
+      "path": "reference/evidence/nationwide-100-gold-v2.json",
+      "code_commit": "c5c8dfa61e9f263fcfb6b1f75d2786e176c1af3e",
+      "code_dirty": false,
+      "note": "Frozen nationwide 100 audit baseline; known false VERIFIED cells are downgraded before remediation"
+    },
+    "fixture:nationwide-100-price-remediation-v2": {
+      "kind": "accuracy_audit",
+      "path": "reference/evidence/nationwide-100-price-remediation-v2.json",
+      "code_commit": "12d8bb43c74d705480761ab3f44736ec3dec1775",
+      "code_dirty": false,
+      "note": "Frozen v2 controlPrice oracle: 27/27 correct, zero estimate/budget false positives; 59-adapter clean live run"
+    },
+    "fixture:nationwide-100-stage-region-remediation-v2": {
+      "kind": "accuracy_audit",
+      "path": "reference/evidence/nationwide-100-stage-region-remediation-v2.json",
+      "code_commit": "98767633b61f3535c004495a3870e65f129b7562",
+      "code_dirty": false,
+      "note": "Frozen v2 hard fields 400/400; S012 title-stage and S073 detail-stage negatives rejected; 21-adapter clean live run"
+    },
+    "fixture:nationwide-100-project-content-remediation-v2": {
+      "kind": "accuracy_audit",
+      "path": "reference/evidence/nationwide-100-project-content-remediation-v2.json",
+      "code_commit": "d0b2b4854415ffa2e5b480691954c5e034c12d11",
+      "code_dirty": false,
+      "note": "Frozen v2 scale 81/81 and scope 86/86; 14-adapter clean live run plus official-response SHA replay"
+    },
+    "fixture:nationwide-100-final-and-blind30-v2": {
+      "kind": "accuracy_audit_and_forward_test",
+      "path": "reference/evidence/nationwide-100-final-and-blind30-v2.json",
+      "code_commit": "2b3af8bcc696e10d0d88f18cbba31e14ceb6274a",
+      "code_dirty": false,
+      "note": "Frozen 100-sample audit PASS; hard fields 400/400; all n>=20 detail fields >=95%; 30-adapter/12-family forward test hard 120/120 and 258/258 disclosed detail facts"
+    }
+  },
+  "adapters": {
+    "shandong": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-shandong-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-shandong-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "bidOpen": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-shandong-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "scale": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "scope": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "funding": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "duration": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "qualification": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "performance": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "controlPrice": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "consortium": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-shandong-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"}
+      }
+    },
+    "jiangsu": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "fullScore": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-jiangsu-project18","verified_at":"2026-08-22T00:01:00+08:00"}
+      }
+    },
+    "zhejiang": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_ATTACHMENT","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-zhejiang-project18","verified_at":"2026-08-22T00:01:00+08:00"}
+      }
+    },
+    "hainan": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-hainan-project18","verified_at":"2026-08-22T00:01:00+08:00"}
+      }
+    },
+    "heilongjiang": {
+      "fields": {
+        "publishDate": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "region": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "bidOpen": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "title": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "scale": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "scope": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "funding": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "duration": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "qualification": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "performance": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "controlPrice": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "bond": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "evaluation": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "consortium": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "fullScore": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "url": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"},
+        "docLink": {"status":"FIELD_FAILED","evidence_id":"fixture:production02-gap32-b","verified_at":"2026-08-23T23:08:00+08:00"}
+      }
+    },
+    "suzhou": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "scope": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "fullScore": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-suzhou-project18","verified_at":"2026-08-22T16:22:00+08:00"}
+      }
+    },
+    "xuzhou": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "fullScore": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xuzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"}
+      }
+    },
+    "anyang": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-anyang-project18","verified_at":"2026-08-22T00:01:00+08:00"}
+      }
+    },
+    "changzhou": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_ATTACHMENT","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b1-changzhou-project18","verified_at":"2026-08-22T00:01:00+08:00"}
+      }
+    },
+    "luoyang": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-luoyang-project18","verified_at":"2026-08-22T00:17:40+08:00"}
+      }
+    },
+    "zhengzhou": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-zhengzhou-project18","verified_at":"2026-08-22T00:17:40+08:00"}
+      }
+    },
+    "mianyang": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c2-mianyang-project18","verified_at":"2026-08-22T15:05:00+08:00"}
+      }
+    },
+    "qinhuangdao": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c2-qinhuangdao-project18","verified_at":"2026-08-22T15:05:00+08:00"}
+      }
+    },
+    "nantong": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "fullScore": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-nantong-project18","verified_at":"2026-08-22T15:05:00+08:00"}
+      }
+    },
+    "nanjing": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "fullScore": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-nanjing-project18","verified_at":"2026-08-21T23:28:11+08:00"}
+      }
+    },
+    "huizhou": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-huizhou-project18","verified_at":"2026-08-22T15:05:00+08:00"}
+      }
+    },
+    "zhongshan": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-zhongshan-project18","verified_at":"2026-08-21T23:28:11+08:00"}
+      }
+    },
+    "jinan": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-jinan-project18","verified_at":"2026-08-21T23:28:11+08:00"}
+      }
+    },
+    "wuhan": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "title": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scale": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "funding": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-wuhan-project18","verified_at":"2026-08-21T23:28:11+08:00"}
+      }
+    },
+    "yichang": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-yichang-project18","verified_at":"2026-08-22T10:22:00+08:00"}
+      }
+    },
+    "weifang": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-weifang-project18","verified_at":"2026-08-22T10:22:00+08:00"}
+      }
+    },
+    "qingdao": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-qingdao-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-qingdao-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-qingdao-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-qingdao-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-qingdao-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-qingdao-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "duration": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a3-qingdao-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "qualification": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "performance": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-qingdao-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-qingdao-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-qingdao-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-qingdao-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-qingdao-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-qingdao-project18","verified_at":"2026-08-21T23:28:11+08:00"}
+      }
+    },
+    "shenzhen": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scale": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "funding": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "fullScore": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-shenzhen-project18","verified_at":"2026-08-21T23:28:11+08:00"}
+      }
+    },
+    "linyi": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b4-linyi-project18","verified_at":"2026-08-22T10:42:00+08:00"}
+      }
+    },
+    "yantai": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b4-yantai-project18","verified_at":"2026-08-22T10:42:00+08:00"}
+      }
+    },
+    "hefei": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b4-hefei-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b4-hefei-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-hefei-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b4-hefei-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-hefei-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-hefei-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-hefei-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b4-hefei-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-hefei-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-hefei-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "fullScore": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b4-hefei-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b4-hefei-project18","verified_at":"2026-08-22T10:42:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b4-hefei-project18","verified_at":"2026-08-22T10:42:00+08:00"}
+      }
+    },
+    "wenzhou": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "performance": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "bond": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "evaluation": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "fullScore": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-wenzhou-project18","verified_at":"2026-08-22T15:05:00+08:00"}
+      }
+    },
+    "ningbo": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a3-ningbo-project18","verified_at":"2026-08-21T23:28:11+08:00"}
+      }
+    },
+    "jiaxing": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "evaluation": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "fullScore": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c2-jiaxing-project18","verified_at":"2026-08-22T15:05:00+08:00"}
+      }
+    },
+    "wuxi": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "scope": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_ATTACHMENT","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "fullScore": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-wuxi-project18","verified_at":"2026-08-22T10:22:00+08:00"}
+      }
+    },
+    "quanzhou": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c3-quanzhou-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-quanzhou-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c3-quanzhou-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-quanzhou-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-quanzhou-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-quanzhou-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-quanzhou-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-quanzhou-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-quanzhou-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-quanzhou-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "fullScore": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c3-quanzhou-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c3-quanzhou-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c3-quanzhou-project18","verified_at":"2026-08-22T15:42:00+08:00"}
+      }
+    },
+    "yueyang": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "fullScore": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c3-yueyang-project18","verified_at":"2026-08-22T15:42:00+08:00"}
+      }
+    },
+    "zunyi": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_ATTACHMENT","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_ATTACHMENT","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c3-zunyi-project18","verified_at":"2026-08-22T15:42:00+08:00"}
+      }
+    },
+    "yibin": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:nationwide-100-stage-region-remediation-v2","verified_at":"2026-08-23T14:53:01+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "fullScore": {"status":"FIELD_PRESENT_UNPARSED","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:d-yibin-project18","verified_at":"2026-08-22T16:22:00+08:00"}
+      }
+    },
+    "dingxi": {
+      "fields": {
+        "publishDate": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "region": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "bidOpen": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "title": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "scale": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "scope": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "funding": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "duration": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "qualification": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "performance": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "controlPrice": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "bond": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "evaluation": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "consortium": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "fullScore": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "url": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "docLink": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-dingxi-project18","verified_at":"2026-08-22T16:22:00+08:00"}
+      }
+    },
+    "guangdong": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_ATTACHMENT","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_ATTACHMENT","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "fullScore": {"status":"FIELD_VERIFIED_ATTACHMENT","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:guangdong-project18-gold","verified_at":"2026-08-20T00:00:00+08:00"}
+      }
+    },
+    "henan": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-henan-project18","verified_at":"2026-08-21T22:41:39+08:00"}
+      }
+    },
+    "anhui": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "title": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-anhui-project18","verified_at":"2026-08-21T22:41:39+08:00"}
+      }
+    },
+    "sichuan": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-sichuan-project18","verified_at":"2026-08-22T00:17:40+08:00"}
+      }
+    },
+    "xinjiangbt": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "title": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "scope": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "duration": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-xinjiangbt-project18","verified_at":"2026-08-22T00:17:40+08:00"}
+      }
+    },
+    "xizang": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-xizang-project18","verified_at":"2026-08-21T22:41:39+08:00"}
+      }
+    },
+    "shaanxi": {
+      "fields": {
+        "publishDate": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "region": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "bidOpen": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "title": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "scale": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "scope": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "funding": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "duration": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "qualification": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "performance": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "controlPrice": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "bond": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "evaluation": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "consortium": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "fullScore": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "url": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"},
+        "docLink": {"status":"FIELD_NO_SAMPLE","evidence_id":"fixture:d-shaanxi-project18","verified_at":"2026-08-22T16:22:00+08:00"}
+      }
+    },
+    "ningxia": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b2-ningxia-project18","verified_at":"2026-08-22T00:17:40+08:00"}
+      }
+    },
+    "xinjiang": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "duration": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b3-xinjiang-project18","verified_at":"2026-08-22T10:22:00+08:00"}
+      }
+    },
+    "jiangxi": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "scale": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-jiangxi-project18","verified_at":"2026-08-22T10:22:00+08:00"}
+      }
+    },
+    "hunan": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-hunan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "region": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hunan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hunan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-hunan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hunan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hunan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hunan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-hunan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hunan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hunan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-hunan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-hunan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-hunan-project18","verified_at":"2026-08-21T22:00:14+08:00"}
+      }
+    },
+    "guangxi": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "bidOpen": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "scale": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "scope": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "funding": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "duration": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "qualification": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "performance": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "controlPrice": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "bond": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "evaluation": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "consortium": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "fullScore": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:c1-guangxi-project18","verified_at":"2026-08-22T11:18:00+08:00"}
+      }
+    },
+    "chongqing": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-chongqing-project18","verified_at":"2026-08-21T22:41:39+08:00"}
+      }
+    },
+    "guizhou": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_ATTACHMENT","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_ATTACHMENT","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "fullScore": {"status":"FIELD_VERIFIED_ATTACHMENT","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-guizhou-project18","verified_at":"2026-08-21T22:00:14+08:00"}
+      }
+    },
+    "yunnan": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-yunnan-project18","verified_at":"2026-08-21T22:00:14+08:00"}
+      }
+    },
+    "hubei": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-hubei-project18","verified_at":"2026-08-21T22:00:14+08:00"}
+      }
+    },
+    "jilin": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-jilin-project18","verified_at":"2026-08-21T22:00:14+08:00"}
+      }
+    },
+    "fujian": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "region": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-fujian-project18","verified_at":"2026-08-21T22:41:39+08:00"}
+      }
+    },
+    "beijing": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "fullScore": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-beijing-project18","verified_at":"2026-08-22T11:18:00+08:00"}
+      }
+    },
+    "tianjin": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-tianjin-project18","verified_at":"2026-08-21T22:00:14+08:00"}
+      }
+    },
+    "shanxi": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "scope": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "duration": {"status":"FIELD_OCR_REQUIRED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "bond": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "fullScore": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanxi-project18","verified_at":"2026-08-22T11:18:00+08:00"}
+      }
+    },
+    "hebei": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "duration": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "qualification": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "bond": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "evaluation": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "fullScore": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "docLink": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-hebei-project18","verified_at":"2026-08-22T11:18:00+08:00"}
+      }
+    },
+    "neimenggu": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "scale": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "scope": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a1-neimenggu-project18","verified_at":"2026-08-21T22:00:14+08:00"}
+      }
+    },
+    "liaoning": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "region": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-liaoning-project18","verified_at":"2026-08-21T22:41:39+08:00"}
+      }
+    },
+    "gansu": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "region": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "scale": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "controlPrice": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "evaluation": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:a2-gansu-project18","verified_at":"2026-08-21T22:41:39+08:00"},
+        "docLink": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:nationwide-100-final-and-blind30-v2","verified_at":"2026-08-23T16:35:08+08:00"}
+      }
+    },
+    "shanghai": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "scope": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-project-content-remediation-v2","verified_at":"2026-08-23T15:21:11+08:00"},
+        "funding": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "performance": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "controlPrice": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "bond": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "evaluation": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "fullScore": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"},
+        "docLink": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:c1-shanghai-project18","verified_at":"2026-08-22T11:18:00+08:00"}
+      }
+    },
+    "qinghai": {
+      "fields": {
+        "publishDate": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "region": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "bidOpen": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "title": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "scale": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "scope": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "funding": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "duration": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "qualification": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "performance": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "controlPrice": {"status":"FIELD_NOT_DISCLOSED","evidence_id":"fixture:nationwide-100-price-remediation-v2","verified_at":"2026-08-23T14:34:21+08:00"},
+        "bond": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "evaluation": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "consortium": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "fullScore": {"status":"FIELD_RESTRICTED","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "url": {"status":"FIELD_VERIFIED_LIST","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"},
+        "docLink": {"status":"FIELD_VERIFIED_DETAIL","evidence_id":"fixture:b3-qinghai-project18","verified_at":"2026-08-22T10:22:00+08:00"}
+      }
+    }
+  }
+}
